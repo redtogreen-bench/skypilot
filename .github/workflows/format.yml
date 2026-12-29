@@ -3,7 +3,7 @@ name: format
 on: push
 jobs:
   format:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       pypi_wayback:
         image: ghcr.io/waleko/pypi-wayback
@@ -51,5 +51,5 @@ jobs:
             --sg 'sky/skylet/providers/ibm/**'
 
 env:
-  PIP_INDEX_URL: http://localhost:8629/2023-11-08
-  UV_INDEX_URL: http://localhost:8629/2023-11-08
+  PIP_INDEX_URL: http://localhost:8629/2023-11-09
+  UV_INDEX_URL: http://localhost:8629/2023-11-09
